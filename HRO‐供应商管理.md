@@ -80,4 +80,24 @@ sl_quotation    报价单
 ```
 调用过程prc_gen_expd_bill
 ```
+2. 查看供应商账单日志getLogList
+```
+pd_ef_generate 财务生成应收主表
+pd_ef_generate_detail 财务生成应收明细表
+```
+3. 供应商应收明细查询/账单锁定解锁删除查询/应收查询getRecListForLock
+```
+sys_user_info
+pd_pay_detail 供应商支付明细表
+ss_pay_audit  支付审核
+pd_ef_bill    财务应收
+sys_department_info
+pd_ef_version 财务应收版本表
+pd_ef_template 供应商帐单设置表
+EF_BILL_DEL_INFO 账单删除审批表
+```
+4. 客户一次性项目合并查询getOneCharges
+```
+pd_ef_onecharges
+```
 
