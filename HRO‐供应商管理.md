@@ -8,7 +8,7 @@ PD_PROVIDER_CS_AUTH 供应商客服权限表
 vw_provider
 sys_user_info
 ```
-## 个人订单管理
+# 个人订单管理
 externalEmpHireSep/
 1. 接单完善查询queryExEmpOrderListForPer
 ```
@@ -75,7 +75,7 @@ bd_employee
 hs_emp_hire_sep  员工入离职  
 sl_quotation    报价单  
 ```
-## 财务管理exBill/
+# 财务管理exBill/
 1. 生成账单createBill
 ```
 调用过程prc_gen_expd_bill
@@ -101,7 +101,7 @@ EF_BILL_DEL_INFO 账单删除审批表
 pd_ef_onecharges
 ```
 
-## 支付管理/providerPay/
+# 支付管理/providerPay/
 1. 支付申请
 2. 支付汇总查询pageQueryPaySummary
 ```
