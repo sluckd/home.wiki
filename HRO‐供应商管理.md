@@ -101,3 +101,82 @@ EF_BILL_DEL_INFO 账单删除审批表
 pd_ef_onecharges
 ```
 
+## 支付管理/providerPay/
+1. 支付申请
+2. 支付汇总查询pageQueryPaySummary
+```
+sys_department_info
+pd_provider_group 供应商集团
+vw_provider
+ss_group 社保组表
+bd_emp_maintain 用工方维护表
+bd_customer
+bd_base_data
+sys_user_info
+wfl_process_ins
+bd_file_info
+pd_prvd_group_relation
+sys_branch_title 分公司抬头表
+ss_pay_audit 支付审核表
+PD_DYN_DATA 动态数据表
+PD_PAY_DETAIL 供应商支付明细表
+```
+3. 支付查询pageQueryPayItem
+```
+sys_department_info
+pd_provider_group
+vw_provider
+ss_group
+bd_emp_maintain
+bd_customer
+bd_base_data
+sys_user_info
+wfl_process_ins
+bd_file_info
+pd_dyn_data
+sys_user_role_relation
+sys_user_department_relation
+sys_role
+pd_prvd_group_relation
+sys_branch_title
+ss_pay_audit
+pd_pay_item 供应商支付付款子项表
+```
+4. 支付明细查询queryPrvdPayDetail
+```
+pd_ef_detail 财务应收明细表
+pd_ef_bill 财务应收表
+bd_employee 
+ss_group 社保组表
+bd_product 产品
+sys_department_info 
+bd_customer 
+ss_pay_audit 支付审核
+pd_pay_detail 供应商支付明细表
+sys_user_info
+```
+5. 档案外部供应商支付postPayApprove
+* 添加支付主记录 SS_PAY_AUDIT
+* 插入支付明细 pd_pay_detail pd_dyn_data
+* 插入派单地批次 pd_pay_item pd_dyn_data
+* 汇总更新支付主表申请金额 ss_pay_audit
+* 启动支付流程 开启流程PdPay
+* 更新状态SS_PAY_AUDIT
+6.档案外部供应商支付查询selectFilePayOfAssignerProvider
+```
+sys_department_info
+pd_provider_group
+vw_provider
+ss_group
+bd_emp_maintain
+bd_customer
+bd_base_data
+sys_user_info
+wfl_process_ins
+bd_file_info
+pd_prvd_group_relation
+sys_branch_title
+ss_pay_audit
+PD_DYN_DATA
+```
+> 导出网银模板exportBankTemplate
