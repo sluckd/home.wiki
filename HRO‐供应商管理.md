@@ -214,3 +214,6 @@ bd_customer
 hs_subcontract 小合同表     
 sys_department_info
 ```
+# 外部供应商维护
+
+# 供应商集团设置
