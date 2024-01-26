@@ -162,7 +162,8 @@ sys_user_info
 * 汇总更新支付主表申请金额 ss_pay_audit
 * 启动支付流程 开启流程PdPay
 * 更新状态SS_PAY_AUDIT
-6.档案外部供应商支付查询selectFilePayOfAssignerProvider
+6.档案外部供应商支付查询
+selectFilePayOfAssignerProvider
 ```
 sys_department_info
 pd_provider_group
@@ -180,3 +181,36 @@ ss_pay_audit
 PD_DYN_DATA
 ```
 > 导出网银模板exportBankTemplate
+7.残疾保障金外部供应商支付
+/filePay
+* 提交支付审批/postPayApprove
+```
+SS_PAY_AUDIT 支付审核表
+pd_pay_file_emp_snap 档案支付明细快照表(雇员) SNAP=Snapshot
+pd_pay_file_cust_snap 档案支付明细快照表(客户)SNAP=Snapshot
+PRC_SS_PAY_ADD_ITEM 存储过程（根据支付主记录按照派单地分拆记录合并插入到 派单地子表）
+```
+8.残疾保障金外部供应商支付查询
+/filePay/selectFilePayOfAssignerProvider
+```
+ss_pay_audit 支付审核表
+pd_pay_item 供应商支付付款子项表
+pd_dyn_data 动态表数据
+```
+9.残疾保障金外部供应商支付汇总查询
+providerPay/pageQueryPaySummary
+```
+ss_pay_audit
+PD_PAY_DETAIL
+PD_DYN_DATA
+```
+10.残疾保障金数据维护
+/disabilityImp/getDisabilityImp
+```
+pd_disability_imp  残疾保障金维护数据表
+hs_emp_hire_sep  员工入离职表
+bd_employee 员工表       
+bd_customer        
+hs_subcontract 小合同表     
+sys_department_info
+```
