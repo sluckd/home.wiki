@@ -215,5 +215,53 @@ hs_subcontract 小合同表
 sys_department_info
 ```
 # 外部供应商维护
-
+/provider/list
+```
+sys_department_info
+```
 # 供应商集团设置
+outerProvider/manage/provider/group/list
+```
+PD_PROVIDER_GROUP 供应商集团表
+```
+# 供应商集团合同维护
+/providerContract/list
+```
+pd_provider_group_contract 集团供应商合同信息维护
+pd_provider_group 供应商集团表
+wfl_process_ins 流程实例表
+```
+# 供应商报表
+```
+两个导出Excel的菜单
+```
+# 供应商工资
+* 支付查询
+supplierTask/getSupplierTaskPage
+```
+pp_withhold_agent 扣缴义务人维护表
+ss_pay_detail 支付明细表
+wg_data WG_薪资数据表
+SS_PAY_AUDIT 支付审核表
+wg_pay_batch 薪资发放批次
+wg_supplier_pay 供应商支付主表
+bd_customer 
+pd_prvd_group_relation 供应商集团与供应商关系表(1个供应商只属于一个供应商集团)
+pd_provider_group 供应商集团表
+SYS_USER_INFO
+sys_department_info
+```
+* 未支付查询
+supplierTask/queryWageSupplierNonPay
+```
+ss_pay_detail 支付明细表
+WG_SUPPLIER_PAY 供应商支付主表
+sys_department_info 
+sys_branch_title
+pp_withhold_agent 扣缴义务人维护表
+bd_base_data
+WG_SUPPLIER_PAY 供应商支付主表
+wg_pay_batch 薪资发放批次
+ss_pay_audit 支付审核表
+BD_CUSTOMER 
+```
